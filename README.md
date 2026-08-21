@@ -1,6 +1,6 @@
 # Hi, I'm Febri 👋
 
-🎓 Mathematics Graduate | 📊 Aspiring Data Analyst
+🎓 Mathematics Graduate
 
 I am a Mathematics graduate with an interest in data analysis,
 business intelligence, and data-driven decision making.
